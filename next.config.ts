@@ -10,6 +10,9 @@ const nextConfig: NextConfig = {
     return [
       { source: "/gama-cyprus", destination: "/gama-cyprus/index.html" },
       { source: "/gama-cyprus/", destination: "/gama-cyprus/index.html" },
+      // sixline is a static Vite build (built with --base=/sixline/), so its assets use absolute paths
+      { source: "/sixline", destination: "/sixline/index.html" },
+      { source: "/sixline/", destination: "/sixline/index.html" },
     ];
   },
 };
