@@ -2,3 +2,4 @@
 # keep them out of GitHub's language stats.
 public/gama-cyprus/** linguist-vendored
 public/gama-london.html linguist-vendored
+public/sixline/** linguist-vendored
